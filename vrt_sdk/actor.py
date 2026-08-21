@@ -29,7 +29,6 @@ class Actor:
     self.available_interfaces: any = actor_json["available_interfaces"]
     self.desc: str = actor_json["desc"]
     self.disabled: bool = actor_json["disabled"]
-    self.fq_hostname: str = actor_json["fq_hostname"]
     self.gateway: str = actor_json["gateway"]
     self.hostname: str = actor_json["hostname"]
     self.id: int = actor_json["id"]
